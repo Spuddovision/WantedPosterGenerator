@@ -1,0 +1,72 @@
+body {
+    background-image: url("old-scratched-surface-5423277.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    image-rendering: pixelated;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    line-height: 1;
+
+    gap: 2.5%;
+    min-height: 100vh;
+
+    margin: 0;
+    height: 100dvh;
+}
+
+div {
+    display: inline;
+    margin: 1%;
+}
+
+.option {
+    background-image: url(wooden-board-in-cartoon-style-free-png.webp);
+    background-size: contain;
+    background-position: center;
+    background-size: 100% auto;
+
+    display: block;
+    padding: 10px;
+}
+
+.poster {
+    background-image: url("old-parchment-paper-with-a-rough-surface-free-png.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-size: 110%;
+    image-rendering: pixelated;
+
+    padding: 2em;
+}
+
+input {
+    background-image: url(wooden-board-in-cartoon-style-free-png.webp);
+    object-fit: contain;
+
+}
+
+input[type="file"]::file-selector-button, input[type="button"] {
+    background-image: url(wooden-board-in-cartoon-style-free-png.webp);
+    object-fit: contain;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#outImage {
+    filter: sepia(100%) hue-rotate(-10deg) saturate(120%) brightness(90%);
+
+    width: 250px;
+    height: 200px;
+    object-fit: contain;
+}

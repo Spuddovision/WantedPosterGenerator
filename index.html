@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanted Poster Generator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div>
+            <div class="option">
+                <form action="Outlaw's Name">
+                    <h3>Input Outlaw's name</h3>
+                    <input type="text" id="inputName">
+                    <input type="button" value="Submit" onclick="submitName()">
+                </form>
+            </div>
+
+            <div class="option">
+                <form action="Outlaw's Crimes">
+                    <h3>Input Outlaw's Crimes</h3>
+                    <input type="text" id="inputCrimes">
+                    <input type="button" value="Submit" onclick="submitCrimes()">
+                </form>
+            </div>
+
+            <div class="option">
+                <form action="Outlaw's Bounty">
+                    <h3>Input Outlaw's Bounty</h3>
+                    <input type="number" id="inputBounty">
+                    <input type="button" value="Submit" onclick="submitBounty()">
+                </form>
+            </div>
+
+            <div class="option">
+                <form action="Outlaw's Image">
+                    <h3>Input Outlaw's Image</h3>
+                    <input type="file" id="inputImage">
+                    <input type="button" value="Submit" onclick="submitImage()">
+                </form>
+            </div>
+        </div>
+
+        <div class="poster">
+            <h2>WANTED</h2>
+            <h1 id="outputBounty"></h1>
+            <img id="outImage" src="" alt="">
+            <h2>DEAD OR ALIVE</h2>
+            <h3 id="outputName">NAME</h3>
+            <h3 id="outputCrimes">CRIMES</h3>
+        </div>
+    </div>
+
+    <script src="code.js"></script>
+</body>
+</html>
